@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "sha1": "e3eec8761a8708420eb460c60170e54fb0915869",
+  "hash_tree_depth": 2,
+  "module_name": "",
+  "description": "",
+  "includes_module_contents": false,
+  "includes_client_contents": true,
+  "total_files": 119355,
+  "total_bytes": 4560831719,
+  "on_disk_bytes": 2356,
+  "created": 1771710738,
+  "created_with": "neverwinter 2.1.2 (/07a475, nim 2.2.4)"
+}
